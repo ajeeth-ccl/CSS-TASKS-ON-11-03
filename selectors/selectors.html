@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="./selectors.css"/>
+</head>
+<!-- we have selectors of 4 types like element(name)selector,
+ classselector,idselector,universalselector.  -->
+ <!-- we also need to know the specificity of the css (!important,inline,id,class,element) -->
+<body>
+<div class="box1" >
+This is class
+</div>
+<div id="box2" style="background-color: brown !important;; background-color: aqua; " >
+This is ID and Im adding internal CSS but we get brown color because of higher specificity
+now i have added another background color blue normally it will take the second color but hear 
+I have USED !important SO it will take only brown color
+</div>
+
+    
+</body>
+</html>

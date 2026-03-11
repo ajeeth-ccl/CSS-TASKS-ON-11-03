@@ -1,0 +1,22 @@
+ .boxmodel{
+            width: 500px;
+        padding: 50px;
+        border: 2px solid black;
+        margin: 100px;
+        background-color: aqua;
+        }
+        .border-box{
+            width: 600px;
+            background-color: burlywood;
+            padding: 100px;
+            margin: 100px;
+            box-sizing: border-box;
+        }
+       .content-box{
+            width: 600px;
+            background-color: burlywood;
+            padding: 100px;
+            margin: 100px;
+            box-sizing: content-box;
+            
+        }

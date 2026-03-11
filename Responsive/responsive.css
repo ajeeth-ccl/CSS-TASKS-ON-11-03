@@ -1,0 +1,30 @@
+div{
+    background-color: burlywood;
+    font-size: 32px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    text-align: center;
+
+    
+
+}
+@media (max-width:576px) {
+    div{
+        background-color: brown;
+    }
+}
+@media  (min-width:577px) and (max-width:768px) {
+    div{
+        background-color: rgb(66, 125, 17);
+    }
+}
+@media (min-width:769px) and (max-width:992px) {
+    div{
+        background-color: rgb(165, 42, 149);
+    }
+}
+@media (min-width:993px) and (max-width:1200px) {
+    div{
+        background-color: rgb(67, 42, 165);
+    }
+}

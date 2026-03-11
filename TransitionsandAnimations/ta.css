@@ -1,0 +1,42 @@
+
+        .primary-Btn{
+            background-color: burlywood;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 25px;
+            border: 0;
+            margin-left: 500px;
+            margin-top: 100px;
+            transition: transform 1s ease-in ;
+           
+        }
+        .primary-Btn:hover{transform: rotate(360deg) scale(1.5);background-color: yellow;}
+
+        .secondary-Btn{
+              background-color: red;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 25px;
+            border: 0;
+            margin-left: 100px;
+            margin-top: 100px;
+            
+        }
+
+        .secondary-Btn{
+            animation-name: button1;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-duration: 5s;
+          
+            animation-direction: alternate;
+
+        }
+        @keyframes button1 {
+            0%{transform: rotate(0deg) scale(1.1);}
+            25%{transform: rotate(90deg) scale(1.5);}
+            50%{transform: rotate(180deg) scale(1.5);}
+            75%{transform: rotate(270deg) scale(1.8);}
+            100%{transform: rotate(360deg) scale(1.1);}
+            
+        }
